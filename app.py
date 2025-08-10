@@ -30,7 +30,7 @@ SCHEME_TYPE_SMALL_CAP_FUNDS = "Open Ended Schemes ( Equity Scheme - Small Cap Fu
 if "mf_data_db.Reader" not in st.session_state:
     st.session_state["mf_data_db.Reader"] = mf_data_db.Reader()
 
-reader = mf_data_db.Reader()
+reader = st.session_state["mf_data_db.Reader"]
 
 if "unique_scheme_types" not in st.session_state:
     st.session_state["unique_scheme_types"] = [

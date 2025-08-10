@@ -1,0 +1,7 @@
+*.swp
+*.swp
+**__pycache__/*
+**.ipynb_checkpoints/*
+**/*.db
+**/*.db.wal
+venv/*
